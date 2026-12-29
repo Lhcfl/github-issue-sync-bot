@@ -1,0 +1,16 @@
+{
+  "matrix": {
+    "homeserverUrl": "https://matrix.example.org",
+    "accessToken": "syt_xxx_xxx",
+    "autoJoin": true
+  },
+  "github": {
+    "appId": "123456",
+    "privateKeyPath": "./issuebot.private-key.pem"
+  },
+  "llm": {
+    "baseUrl": "https://api.deepseek.com/v1",
+    "apiKey": "sk-xxx",
+    "model": "deepseek-chat"
+  }
+}

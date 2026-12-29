@@ -1,0 +1,36 @@
+{
+  "name": "github-issue-sync-bot",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Matr: a Matrix issue bot built on Koishi + official Octokit SDK + a JSON Koishi database",
+  "type": "module",
+  "scripts": {
+    "start": "node src/main.ts",
+    "dev": "node --watch src/main.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test test/**/*.test.ts",
+    "format": "biome format --write .",
+    "lint": "biome lint .",
+    "check": "biome check ."
+  },
+  "dependencies": {
+    "@ai-sdk/openai-compatible": "^3.0.112",
+    "@koishijs/core": "^4.18.11",
+    "@koishijs/plugin-database-sqlite": "^4.7.0",
+    "@koishijs/plugin-http": "^0.6.3",
+    "@lhcfl/adapter-matrix": "^0.3.2",
+    "@octokit/auth-app": "^8.3.1",
+    "ai": "^7.1.22",
+    "koishi": "^4.18.11",
+    "octokit": "^5.0.7",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.6.12",
+    "@types/node": "^26.6.12",
+    "typescript": "^7.1.2"
+  },
+  "engines": {
+    "node": ">=24"
+  }
+}
