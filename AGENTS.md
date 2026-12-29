@@ -1,5 +1,7 @@
 # AGENTS.md — github-issue-sync-bot
 
+另外，如果仓库里存在 `AGENTS.local.md`，还需要额外查看它（本机私有信息，已 gitignore）。
+
 Matrix 群里的 issue bot：Koishi + `@lhcfl/adapter-matrix` + 官方 Octokit + Koishi 数据库（JSON 文件存储）。
 
 ## 常用命令

@@ -4,3 +4,4 @@ data/
 config.json
 *.pem
 .pi/
+AGENTS.local.md
